@@ -1,0 +1,180 @@
+/* PAGE */
+.tutor-container {
+  padding: 25px;
+}
+
+/* TITLE */
+.tutor-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* TABLE */
+.tutor-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+.tutor-table thead {
+  background: #f1f5f9;
+}
+
+.tutor-table th {
+  padding: 12px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* BODY */
+.tutor-table td {
+  padding: 12px;
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid #eee;
+}
+
+/* ROW HOVER */
+.tutor-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* MESSAGE COLUMN */
+.tutor-message {
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* NO DATA */
+.tutor-empty {
+  margin-top: 20px;
+  color: #888;
+}
+
+/* BUTTONS (optional future use) */
+.tutor-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.tutor-delete {
+  background: #ef4444;
+}
+
+.tutor-delete:hover {
+  background: #dc2626;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .tutor-table th,
+  .tutor-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+} 
+
+.tutor-search {
+  margin-top: 15px;
+  margin-bottom: 20px;
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.tutor-search:focus {
+  border-color: #3b82f6;
+} 
+
+/* DELETE BOX */
+.tr-delete-box {
+  margin-top: 10px;
+  padding: 12px;
+  background: #fff1f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  text-align: center;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.tr-delete-box p {
+  margin-bottom: 10px;
+  color: #7f1d1d;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* BUTTON GROUP */
+.tr-delete-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* DELETE BUTTON */
+.tr-delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tr-delete-btn:hover {
+  background: #dc2626;
+}
+
+/* CONFIRM */
+.tr-confirm-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tr-confirm-btn:hover {
+  background: #b91c1c;
+}
+
+/* CANCEL */
+.tr-cancel-btn {
+  background: #e5e7eb;
+  color: #111827;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tr-cancel-btn:hover {
+  background: #d1d5db;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

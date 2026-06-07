@@ -1,0 +1,165 @@
+.students-container {
+  padding: 30px;
+  background: #f9fafb;
+  min-height: 100vh;
+}
+
+.students-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* TABLE */
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.students-table th,
+.students-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+  font-size: 14px;
+}
+
+.students-table th {
+  background: #f3f4f6;
+  font-weight: 600;
+  color: #444;
+}
+
+/* ROW HOVER */
+.students-table tbody tr:hover {
+  background: #f9fafb;
+  transition: 0.2s;
+}
+
+/* INPUTS (EDIT MODE) */
+.students-table input,
+.students-table textarea {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+}
+
+.students-table input:focus,
+.students-table textarea:focus {
+  border-color: #4CAF50;
+}
+
+/* TEXTAREA */
+.students-table textarea {
+  resize: none;
+  height: 40px;
+}
+
+/* BUTTON BASE */
+.students-table button {
+  margin: 3px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+/* EDIT BUTTON */
+.students-table button:first-child {
+  background: #2196f3;
+  color: white;
+}
+
+.students-table button:first-child:hover {
+  background: #1976d2;
+}
+
+/* DELETE BUTTON */
+.students-table button:nth-child(2) {
+  background: #f44336;
+  color: white;
+}
+
+.students-table button:nth-child(2):hover {
+  background: #d32f2f;
+}
+
+/* SAVE BUTTON (editing mode) */
+.students-table button:only-child {
+  background: #4CAF50;
+  color: white;
+  font-weight: 500;
+}
+
+.students-table button:only-child:hover {
+  background: #388e3c;
+} 
+ 
+.btn-add {
+  margin-bottom: 15px;
+  padding: 8px 14px;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-add:hover {
+  opacity: 0.9;
+}
+
+/* FORM */
+.add-form {
+  background: #f9fafb;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.add-form input,
+.add-form textarea {
+  width: 100%;
+  margin: 6px 0;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.add-actions {
+  margin-top: 10px;
+}
+
+.add-actions button {
+  margin-right: 8px;
+}  
+.btn-save {
+  background: #3b82f6; /* blue */
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.btn-save:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+.btn-save:active {
+  transform: scale(0.97);
+}

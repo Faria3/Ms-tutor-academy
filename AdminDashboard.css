@@ -1,0 +1,358 @@
+.dash {
+  padding: 1.5rem;
+  background: #fff;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+/* ── TOP BAR ── */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 0.5px solid #e5e5e5;
+}
+.dash-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: #111;
+}
+.dash-date {
+  font-size: 12px;
+  color: #999;
+  margin-top: 2px;
+}
+.admin-badge {
+  background: #f4f4f4;
+  border: 0.5px solid #e0e0e0;
+  border-radius: 99px;
+  padding: 4px 14px;
+  font-size: 12px;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.online-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #1D9E75;
+  display: inline-block;
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #999;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  margin-top: 1.5rem;
+}
+
+/* ── STAT CARDS ── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+}
+.stat-card {
+  background: #fafafa;
+  border: 0.5px solid #ebebeb;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+.stat-card:hover {
+  border-color: #ccc;
+}
+.stat-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stat-num {
+  font-size: 22px;
+  font-weight: 500;
+  color: #111;
+}
+.stat-lbl {
+  font-size: 12px;
+  color: #888;
+}
+.stat-tag {
+  font-size: 11px;
+  border-radius: 99px;
+  padding: 2px 8px;
+  display: inline-block;
+  font-weight: 500;
+  width: fit-content;
+}
+.green-tag { background: #EAF3DE; color: #27500A; }
+.red-tag   { background: #FCEBEB; color: #A32D2D; }
+.gray-tag  { background: #f0f0f0; color: #555; }
+
+/* ── TWO COLUMN ── */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* ── CARD ── */
+.card {
+  background: #fff;
+  border: 0.5px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+.empty-msg {
+  font-size: 13px;
+  color: #bbb;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* ── ACTIVITY ROWS ── */
+.act-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 0.5px solid #f5f5f5;
+}
+.act-row:last-child {
+  border-bottom: none;
+}
+.ava {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+.act-info { flex: 1; }
+.act-name { font-size: 13px; color: #111; }
+.act-sub  { font-size: 11px; color: #999; }
+.act-time { font-size: 11px; color: #bbb; }
+
+/* ── BADGES ── */
+.badge {
+  display: inline-block;
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 99px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.b-pend { background: #FAEEDA; color: #633806; }
+.b-ok   { background: #EAF3DE; color: #27500A; }
+.b-no   { background: #FCEBEB; color: #A32D2D; }
+
+/* ── QUICK ACTIONS ── */
+.qa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+  margin-top: 4px;
+  margin-bottom: 2rem;
+}
+.qa-btn {
+  background: #fafafa;
+  border: 0.5px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.15s, border-color 0.15s;
+}
+.qa-btn:hover {
+  background: #f0f0f0;
+  border-color: #ccc;
+}
+.qa-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  .two-col { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+ 
+
+/* ===== ROOT ===== */
+.dash {
+  background: #f7f8fa;
+  color: #111;
+  min-height: 100vh;
+  padding: 20px;
+  transition: 0.3s ease;
+}
+
+/* DARK MODE */
+.dash.dark {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+/* ===== TOPBAR ===== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* THEME BUTTON */
+.theme-toggle {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.dash.dark .theme-toggle {
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: #fff;
+}
+
+/* ===== CARDS ===== */
+.stat-card,
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+  transition: 0.25s;
+}
+
+.dash.dark .stat-card,
+.dash.dark .card {
+  background: #1e293b;
+  box-shadow: none;
+  border: 1px solid #334155;
+}
+
+/* HOVER */
+.stat-card:hover {
+  transform: translateY(-3px);
+}
+
+/* ===== TEXT ===== */
+.dash.dark .section-label {
+  color: #9ca3af;
+}
+
+.dash.dark .dash-date {
+  color: #94a3b8;
+}
+
+/* ===== BADGES ===== */
+.badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.b-ok {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.b-no {
+  background: #fee2e2;
+  color: #7f1d1d;
+}
+
+.b-pend {
+  background: #fef3c7;
+  color: #78350f;
+}
+
+.dash.dark .b-ok {
+  background: #064e3b;
+  color: #6ee7b7;
+}
+
+.dash.dark .b-no {
+  background: #7f1d1d;
+  color: #fecaca;
+}
+
+.dash.dark .b-pend {
+  background: #78350f;
+  color: #fde68a;
+}
+
+/* ===== QUICK ACTION ===== */
+.qa-btn {
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #eee;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.qa-btn:hover {
+  background: #f3f4f6;
+}
+
+.dash.dark .qa-btn {
+  background: #1e293b;
+  border: 1px solid #334155;
+}
+
+.dash.dark .qa-btn:hover {
+  background: #334155;
+} 
+
+/* STAT CARD TEXT FIX (DARK MODE) */
+.dash.dark .stat-num {
+  color: #f9fafb; /* bright white for numbers */
+}
+
+.dash.dark .stat-lbl {
+  color: #9ca3af; /* soft gray for labels */
+}
+
+.dash.dark div.act-name {
+  color: #ffffff;
+} 
+
+.dash.dark button.qa-btn {
+  color: #ffffff;
+}

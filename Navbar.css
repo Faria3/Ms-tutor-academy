@@ -1,0 +1,220 @@
+/* ===================== */
+/* 🔹 NAVBAR BASE */
+/* ===================== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  height: 70px;   /* fix navbar height */
+
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+
+  padding: 5px 0px;
+}
+
+/* CONTAINER */
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LOGO */
+
+.logo {
+  height: 55px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05); /* slight zoom on hover */
+}
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #4f46e5;
+}
+
+/* ===================== */
+/* 🔹 MENU */
+/* ===================== */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* LINKS */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: #334155;
+  font-weight: 500;
+  padding-bottom: 4px;
+  transition: 0.3s;
+}
+
+/* Hover underline */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: #6366f1;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Active link */
+.nav-links a.active {
+  color: #6366f1;
+}
+
+.nav-links a.active::after {
+  width: 100%;
+}
+
+/* Special "Become Tutor" */
+.tutor-link {
+  color: #6366f1 !important;
+  font-weight: 600;
+}
+
+/* ===================== */
+/* 🔹 BUTTONS */
+/* ===================== */
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* BASE BUTTON */
+.nav-buttons .btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px; 
+   height: 38px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  /* ✅ FIX HEIGHT + ALIGNMENT */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* LOGIN BUTTON */
+.nav-buttons .outline {
+  background: transparent;
+  border: 1px solid #6366f1;
+  color: #6366f1;
+}
+
+.nav-buttons .outline:hover {
+  background: #6366f1;
+  color: #fff;
+}
+
+/* FIND TUTOR BUTTON */
+.nav-buttons .primary {
+  background: #6366f1;
+  color: #fff;
+
+  display: inline-flex;   /* ✅ FIX */
+  align-items: center;
+  justify-content: center; /* ✅ FIX */
+  gap: 8px;
+
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.3);
+}
+
+.nav-buttons .primary:hover {
+  background: #4f46e5;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+}
+
+/* ICON */
+.nav-buttons .icon {
+  font-size: 14px;
+}
+/* ===================== */
+/* 📱 MOBILE */
+/* ===================== */
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+
+    background: white;
+    flex-direction: column;
+    align-items: flex-start;
+
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.3s ease;
+  }
+
+  .nav-menu.show {
+    max-height: 400px;
+    padding: 10px 0;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .nav-links li {
+    padding: 10px 0;
+  }
+
+  .nav-buttons {
+    flex-direction: column;
+    width: 100%;
+    padding: 10px 20px;
+  }
+
+  /* ✅ FIXED (you had wrong selector before) */
+  .nav-buttons .btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,201 @@
+/* =========================
+   OVERLAY (ONLY DEMO)
+========================= */
+.bd-overlay {
+  position: fixed;
+  inset: 0; /* cleaner than top/left/width/height */
+  margin: 0%;
+  background: rgba(0, 0, 0, 0.45); /* slightly softer */
+  backdrop-filter: blur(6px);
+
+  z-index: 3000;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+
+  animation: fadeIn 0.25s ease;
+}
+
+/* =========================
+   DRAWER (RIGHT SIDE)
+========================= */
+.bd-drawer {
+  position: relative; 
+  height: auto;            
+  max-height: 100vh;         
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+
+  max-width: 100%;   /* 👈 remove side shrink */
+  margin: 0%;     /* 👈 remove outer gap */
+  border-radius: 0;  /* 👈 flush edge look */
+
+  background: #ffffff;
+  padding: 40px 15px 15px; /* 👈 reduce from 50px */
+
+  box-shadow: -8px 0 25px rgba(0, 0, 0, 0.18);
+
+  animation: bdSlideRight 0.3s ease;
+  overflow-y: auto;
+}
+
+/* ANIMATION */
+@keyframes bdSlideRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* =========================
+   FORM
+========================= */
+.bd-form {
+   display: flex;
+  flex-direction: column;
+}
+
+.bd-title {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.bd-course {
+  display: inline-block;
+  margin: 0 auto 14px;
+  padding: 6px 14px;
+
+  font-size: 13px;
+  font-weight: 600;
+  color: #6c5ce7;
+
+  background: rgba(108, 92, 231, 0.1);
+  border-radius: 20px;
+
+  letter-spacing: 0.5px;
+}
+
+/* INPUTS */
+.bd-form input,
+.bd-form textarea {
+  padding: 8px;
+  margin-bottom: 10px;
+
+  border-radius: 8px;
+  border: 1px solid #ddd;
+
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+/* FOCUS */
+.bd-form input:focus,
+.bd-form textarea:focus {
+  outline: none;
+  border-color: #6c5ce7;
+  box-shadow: 0 0 0 2px rgba(108, 92, 231, 0.15);
+}
+
+/* TEXTAREA SMALL */
+.bd-form textarea {
+  resize: none;
+  height: 45px;
+}
+
+/* ERROR */
+.bd-error {
+  color: red;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* BUTTON */
+.bd-btn {
+  padding: 12px;
+  border-radius: 8px;
+
+  background: #6c5ce7;
+  color: white;
+  border: none;
+
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bd-btn:hover {
+  background: #5a4bdc;
+}
+
+.bd-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+/* CLOSE BUTTON */
+.bd-close {
+  position: absolute;
+
+  top: 20px;   /* 👈 push down inside */
+  right: 20px; /* 👈 pull inside from edge */
+
+  width: 32px;
+  height: 32px;
+
+  font-size: 14px;
+
+  border-radius: 50%;
+  background: #f1f1f1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 50;
+}
+.bd-close:hover {
+  background: #e0e0e0;
+}
+
+/* =========================
+   📱 MOBILE (BOTTOM SHEET)
+========================= */
+@media (max-width: 768px) {
+
+  .bd-drawer {
+    height: auto;
+    max-height: 85vh;  /* 👈 fits screen */
+    padding: 35px 12px 12px;
+  }
+
+  .bd-form input,
+  .bd-form textarea {
+    padding: 7px; 
+    
+    font-size: 13px;
+  }
+
+  .bd-form textarea {
+    height: 45px;
+  }
+}
+ 
+.success-msg {
+  background: #e6f9f0;
+  color: #0a7a4b;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.error-msg {
+  background: #ffe6e6;
+  color: #a30000;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}

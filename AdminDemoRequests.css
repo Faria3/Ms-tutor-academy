@@ -1,0 +1,149 @@
+.dr-container {
+  padding: 20px;
+}
+
+.dr-title {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+/* SEARCH */
+.dr-search {
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+  margin: 10px 0 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* TABLE */
+.dr-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.dr-table th,
+.dr-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.dr-table th {
+  background: #f3f4f6;
+}
+
+/* MESSAGE */
+.dr-message {
+  max-width: 200px;
+  word-wrap: break-word;
+}
+
+/* STATUS */
+.dr-status {
+  padding: 6px;
+  border-radius: 5px;
+  border: none;
+  font-weight: bold;
+}
+
+.dr-status.pending {
+  background: #facc15;
+  color: black;
+}
+
+.dr-status.contacted {
+  background: #22c55e;
+  color: white;
+}
+
+/* DELETE BUTTON */
+.dr-delete {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}  
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(4px);
+  z-index: 999;
+}
+
+.modal {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  animation: scaleIn 0.2s ease;
+}
+
+.modal h2 {
+  margin-bottom: 10px;
+  color: #e53935;
+}
+
+.modal p {
+  color: #555;
+  font-size: 14px;
+}
+
+.modal-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.btn-cancel {
+  flex: 1;
+  padding: 10px;
+  background: #e5e7eb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  flex: 1;
+  padding: 10px;
+  background: #e53935;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background: #c62828;
+}
+
+.btn-cancel:hover {
+  background: #d1d5db;
+}
+
+/* animation */
+@keyframes scaleIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,185 @@
+/* ===== FOOTER ===== */
+.footer {
+  background: #111;
+  color: #ccc;
+  padding: 50px 60px 20px;
+}
+
+/* Layout */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Columns */
+.footer-col {
+  width: 220px;
+  margin-bottom: 20px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* Links */
+.footer-col a {
+  display: block;
+  color: #ccc;
+  text-decoration: none;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+.footer-col a:hover {
+  color: #6c2bd9;
+}
+
+/* Social */
+.socials a {
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #333;
+  margin-top: 20px;
+  padding-top: 15px;
+  font-size: 14px;
+}
+
+/* ===== ENROLL FORM ===== */
+.enroll-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.enroll-form input,
+.enroll-form select {
+  width: 300px;
+  padding: 12px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.enroll-form button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: #6c2bd9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width: 300px;
+  cursor: pointer;
+}
+
+/* ===== TEACHERS ===== */
+.teacher-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 20px;
+}
+
+.teacher-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.teacher-card:hover {
+  transform: translateY(-5px);
+}
+
+.teacher-card img {
+  width: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.teacher-card h3 {
+  margin: 10px 0;
+}
+
+.teacher-card button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #6c2bd9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ===== RESPONSIVENESS ===== */
+
+/* TABLET */
+@media (max-width: 768px) {
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-col {
+    width: 100%;
+  }
+
+  /* Teacher grid */
+  .teacher-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Form */
+  .enroll-form input,
+  .enroll-form select,
+  .enroll-form button {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+  /* Footer */
+  .footer {
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  /* Teacher grid */
+  .teacher-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Form */
+  .enroll-form input,
+  .enroll-form select,
+  .enroll-form button {
+    width: 100%;
+  }
+} 
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr); /* 👈 2 columns */
+  }
+}

@@ -1,0 +1,226 @@
+.find-tutor {
+  padding: 40px 0;          /* reduced height */
+  text-align: center;
+}
+
+/* TEXT */
+.subtitle {
+  color: #555;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.note {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.contact-line {
+  font-size: 12px;
+  color: #0984e3;
+  margin-bottom: 8px;
+}
+
+/* FORM BOX */
+.form-box {
+  max-width: 380px;         /* slightly smaller */
+  margin: auto;
+  background: white;
+  padding: 18px;            /* reduced padding */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08); 
+   position: relative; /* OK */
+  overflow: visible;  /* 👈 IMPORTANT */
+}
+
+/* LABELS */
+.form-box label {
+  display: block;
+  text-align: left;
+  font-size: 12px;          /* smaller */
+  color: #444;
+  margin-top: 6px;
+  margin-bottom: 2px;
+}
+
+/* INPUTS */
+.form-box input,
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  padding: 8px;             /* smaller */
+  margin-bottom: 8px;       /* tighter spacing */
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+/* TEXTAREA FIX */
+.form-box textarea {
+  min-height: 70px;         /* smaller height */
+  resize: none;             /* prevents stretching */
+}
+
+/* BUTTON */
+.find-tutor .btn {
+  width: auto;              /* 👈 remove full width */
+  padding: 7px 14px;        /* 👈 smaller button */
+  font-size: 12px;
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  display: block;
+  margin-left: auto;        /* 👈 push to right */
+}
+.find-tutor .btn:hover {
+  background: #5a4bdc;
+}
+
+/* WHATSAPP */
+.whatsapp-link {
+  display: block;
+  margin-top: 10px;
+  background: #25D366;
+  color: white;
+  padding: 9px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+/* ERROR */
+.error {
+  color: red;
+  font-size: 12px;
+  margin-bottom: 5px;
+} 
+
+.top-lines {
+  margin: 8px 0 15px;
+  line-height: 1.4;   /* tighter lines */
+}
+
+
+.note {
+  color: #888;
+  margin: 0;          /* remove extra gap */
+} 
+
+
+.header-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;   /* center everything */
+  gap: 10px;                 /* control spacing manually */
+}
+
+.header-row h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+/* group OR + number together */
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.or-text {
+  font-size: 12px;
+  color: #888;
+}
+
+.contact-line {
+  font-size: 13px;
+  color: #0984e3;
+  text-decoration: none;
+} 
+ 
+.success {
+  color: green;
+  font-size: 13px;
+  margin-top: 8px;
+} 
+
+
+
+/* popup box */
+.find-tutor.popup .form-box {
+  max-width: 350px;
+}
+
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5); /* blur effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-box {
+  position: relative;
+  z-index: 10000;
+}
+
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(5px);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 99999;
+}
+
+/* 👇 THIS WAS MISSING */
+.popup-box {
+  position: relative;
+  background: white;
+  padding: 6px;
+  border-radius: 12px;
+
+  width: 90%;
+  max-width: 360px;
+
+  margin-top: 80px; /* 👈 avoids navbar overlap */
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+
+  width: 30px;
+  height: 30px;
+
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 16px;
+  cursor: pointer;
+}

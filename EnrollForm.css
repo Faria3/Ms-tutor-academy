@@ -1,0 +1,119 @@
+/* OVERLAY (background blur) */
+.form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(6px);
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 9999;
+}
+
+/* PANEL (right side) */
+.form-panel {
+  width: 400px;
+  height: 100%;
+  background: white;
+  padding: 25px;
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.2);
+
+  /* animation */
+  transform: translateX(100%);
+  animation: slideIn 0.3s ease forwards;
+}
+
+/* SLIDE ANIMATION */
+@keyframes slideIn {
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* TITLE */
+.form-panel h2 {
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.form-panel input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+/* INPUT FOCUS */
+.form-panel input:focus {
+  border-color: #6366f1;
+}
+
+/* ERROR */
+.error {
+  color: red;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* SUBMIT BUTTON */
+.form-panel .btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* CLOSE BUTTON */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* ===================== */
+/* 📱 MOBILE (BOTTOM SHEET) */
+/* ===================== */
+
+@media (max-width: 768px) {
+  .form-overlay {
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .form-panel { 
+    position: relative;
+    width: 100%;
+    height: 60%; 
+    top: 70px;  
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+
+    /* bottom animation */
+    transform: translateY(100%);
+    animation: slideUp 0.3s ease forwards;
+  }
+
+  @keyframes slideUp {
+    to {
+      transform: translateY(0);
+    }
+  }
+} 
+
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 20px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  z-index: 10;
+}

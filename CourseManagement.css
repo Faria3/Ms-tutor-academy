@@ -1,0 +1,151 @@
+.cm-container {
+  padding: 30px;
+}
+
+.cm-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.cm-empty {
+  margin-top: 10px;
+  color: #666;
+}
+
+/* CARD */
+.cm-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+.cm-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.cm-course-title {
+  margin: 0;
+  color: #6c5ce7;
+}
+
+.cm-description {
+  margin: 8px 0;
+  color: #555;
+}
+
+
+
+/* ACTIONS */
+.cm-actions {
+  margin-top: 10px;
+}
+
+.cm-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.cm-edit {
+  background: #6c5ce7;
+  color: white;
+}
+
+.cm-delete {
+  background: #ef4444;
+  color: white;
+}
+
+.cm-update {
+  background: #10b981;
+  color: white;
+}
+
+.cm-cancel {
+  background: #aaa;
+  color: white;
+}
+
+/* EDIT BOX */
+.cm-edit-box {
+  margin-top: 25px;
+  padding: 20px;
+  border: 2px solid #6c5ce7;
+  border-radius: 10px;
+  background: #fafaff;
+}
+
+.cm-input,
+.cm-textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.cm-textarea {
+  height: 80px;
+} 
+ 
+.cm-image {
+  width: 120px;        /* 👈 smaller width */
+  height: 80px;        /* 👈 smaller height */
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+} 
+
+/* DELETE CONFIRM BOX */
+.cm-delete-box {
+  margin-top: 12px;
+  padding: 12px;
+  background: #fff1f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.cm-delete-box p {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #991b1b;
+  font-weight: 500;
+}
+
+.cm-delete-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* BUTTONS */
+.cm-confirm {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cm-confirm:hover {
+  background: #dc2626;
+}
+
+.cm-cancel {
+  background: #e5e7eb;
+  color: #111827;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cm-cancel:hover {
+  background: #d1d5db;
+}
